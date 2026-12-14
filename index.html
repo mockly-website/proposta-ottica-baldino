@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Ottica Baldino — Ottica e contattologia a Oristano, dal 1884 (bozza)</title>
+  <meta name="description" content="Ottica Baldino, Corso Umberto I 56, Oristano. Ottica e contattologia dal 1884. Bozza non ufficiale preparata da Mockly.">
+  <meta name="theme-color" content="#7FA0BF">
+
+  <link rel="preload" href="fonts/libre-caslon-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    /* Modalità "tavola" (pagina fissa che si mette a fuoco scorrendo): solo se c'è spazio e il movimento è ammesso.
+       Altrimenti la pagina è una normale pagina a scorrimento (vedi style.css). */
+    (function () {
+      var h = document.documentElement;
+      h.classList.add('js');
+      var mq = window.matchMedia('(min-width: 47.5rem) and (min-height: 35rem) and (prefers-reduced-motion: no-preference)');
+      if (mq.matches) h.classList.add('stage');
+    })();
+  </script>
+</head>
+<body>
+
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+
+  <div class="bozza" role="note">
+    <p>Bozza non ufficiale preparata da Mockly: non è il sito ufficiale di Ottica Baldino</p>
+  </div>
+
+  <div class="tavola" id="top">
+    <div class="stage" id="stage" data-tone="azzurro">
+
+      <!-- Fondi che si aprono come un'iride (solo modalità tavola) -->
+      <div class="bgs" aria-hidden="true">
+        <i data-tone="ink"></i><i data-tone="carta"></i><i data-tone="azzurro"></i><i data-tone="ink"></i>
+        <i data-tone="carta"></i><i data-tone="azzurro"></i><i data-tone="ink"></i><i data-tone="azzurro"></i>
+      </div>
+      <svg class="iris" viewBox="0 0 800 800" aria-hidden="true" focusable="false">
+        <circle cx="400" cy="400" r="120"/><circle cx="400" cy="400" r="200"/><circle cx="400" cy="400" r="290"/><circle cx="400" cy="400" r="390"/>
+      </svg>
+
+      <!-- La tavola optotipica: ogni riga è un passo (1/10 … 10/10) -->
+      <aside class="rail" aria-hidden="true">
+        <p class="row" style="--h:21;--n:1"><b>B</b><i>1/10</i></p>
+        <p class="row" style="--h:14;--n:2"><b>AL</b><i>2/10</i></p>
+        <p class="row" style="--h:11;--n:3"><b>DIN</b><i>3/10</i></p>
+        <p class="row" style="--h:9.5;--n:4"><b>OTTI</b><i>4/10</i></p>
+        <p class="row" style="--h:8.5;--n:5"><b>CORSO</b><i>5/10</i></p>
+        <p class="row" style="--h:7.5;--n:6"><b>UMBERT</b><i>6/10</i></p>
+        <p class="row" style="--h:6.5;--n:6"><b>ORISTA</b><i>7/10</i></p>
+        <p class="row" style="--h:6;--n:5"><b>NOBAL</b><i>8/10</i></p>
+        <p class="row" style="--h:5.5;--n:4"><b>DINO</b><i>9/10</i></p>
+        <p class="row" style="--h:5;--n:4"><b>1884</b><i>10/10</i></p>
+      </aside>
+
+      <header class="hud">
+        <a class="hud__logo" href="#top" aria-label="Ottica Baldino 1884, torna all’inizio"><span class="logo" aria-hidden="true"></span></a>
+        <nav class="hud__nav" aria-label="Collegamenti rapidi">
+          <a class="hud__link" href="#orari">Orari e dove</a>
+          <a class="btn" href="tel:+39078378375">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            Chiama
+          </a>
+        </nav>
+      </header>
+
+      <div class="hud2">
+        <p class="diop" aria-hidden="true"><span id="diop">−8,00</span><small>D</small></p>
+        <div class="steppers">
+          <button type="button" id="prev" aria-label="Passo precedente"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 15l6-6 6 6"/></svg></button>
+          <button type="button" id="next" aria-label="Passo successivo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
+        </div>
+      </div>
+
+      <main id="contenuto" class="steps" tabindex="-1">
+
+        <!-- 1/10 — apertura -->
+        <section class="step step--hero" id="s0" data-tone="azzurro" aria-labelledby="t0">
+          <p class="opt" aria-hidden="true" style="--sk:1"><b>B</b><i>1/10</i></p>
+          <div class="step__body">
+            <h1 class="tt tt--xl" id="t0">Dal <span class="u">1884,</span> a&nbsp;fuoco su&nbsp;di&nbsp;te.</h1>
+            <div class="hero__foot">
+            <p class="lead">Ottica e contattologia a Oristano, in Corso Umberto I, 56. Montature da vista e da sole, lenti a contatto, lenti per grandi e piccoli, consigliate da chi ti sta davanti al banco.</p>
+            <div class="cta">
+              <a class="btn btn--big" href="tel:+39078378375">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+                0783 78375
+              </a>
+              <a class="btn btn--big btn--line" href="#orari">Orari e come arrivare</a>
+            </div>
+            </div>
+            <p class="cue" aria-hidden="true"><span class="cue__stage">Scorri: la tavola si mette a fuoco</span><span class="cue__flow">Scorri per mettere a fuoco</span></p>
+
+            <figure class="lens" id="lens" role="group" tabindex="0" aria-label="Fotografia con lente: usa le frecce per spostare la messa a fuoco">
+              <div class="lens__in">
+                <img class="lens__base" src="foto/team-banco.webp" width="1100" height="1375" fetchpriority="high"
+                     alt="Una persona del team Baldino, in camice con il monogramma del negozio, osserva una montatura davanti agli espositori di occhiali da sole.">
+                <img class="lens__sharp" src="foto/team-banco.webp" width="1100" height="1375" alt="" aria-hidden="true">
+                <span class="lens__ring" aria-hidden="true"></span>
+              </div>
+              <figcaption class="lens__hint" aria-hidden="true">Tocca o trascina: sposta la lente</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- 2/10 — storia -->
+        <section class="step step--storia" id="storia" data-tone="ink" aria-labelledby="t1">
+          <p class="opt" aria-hidden="true" style="--sk:.78"><b>AL</b><i>2/10</i></p>
+          <div class="step__body">
+            <p class="yr"><span class="sr-only">1884</span><span id="yr" aria-hidden="true">1884</span></p>
+            <div class="st__txt">
+              <h2 class="tt" id="t1">Nata emporio e ottica.</h2>
+              <p class="lead">Nel 1884 la Ditta Giovanni Baldino apre come attività di emporio e ottica.</p>
+              <p class="tx">Oggi Ottica Baldino è un negozio di ottica e contattologia in Corso Umberto I, a Oristano. Si entra per un paio di occhiali da vista o da sole, per le lenti a contatto, per un controllo delle lenti, e si trova qualcuno con il tempo di ascoltare.</p>
+            </div>
+            <figure class="ph ph--arch">
+              <img src="foto/negozio-volta.webp" width="1000" height="1778" loading="lazy"
+                   alt="L'interno del negozio: un banco con due persone al lavoro, vetrine di occhiali alle pareti e un soffitto a volta dipinto.">
+              <figcaption>Il banco, sotto la volta dipinta.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- 3/10 — montature -->
+        <section class="step step--sv" id="montature" data-tone="carta" aria-labelledby="t2">
+          <p class="opt" aria-hidden="true" style="--sk:.64"><b>DIN</b><i>3/10</i></p>
+          <div class="step__body sv sv--a">
+            <svg class="lc" style="--rot:0deg" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="40" pathLength="100"/></svg>
+            <h2 class="tt tt--sv" id="t2">Montature</h2>
+            <p class="tx">Da vista e da sole, in ampia scelta. Tra le novità presentate di recente: Ray-Ban, Ray-Ban Meta, Persol, Nina Ricci, Kaleos.</p>
+            <figure class="ph ph--round">
+              <img src="foto/montatura-mano.webp" width="900" height="1125" loading="lazy"
+                   alt="Una persona del team in camice bianco mostra una montatura nera a una cliente, davanti a un espositore di occhiali.">
+            </figure>
+          </div>
+        </section>
+
+        <!-- 4/10 — progressive -->
+        <section class="step step--sv" id="progressive" data-tone="azzurro" aria-labelledby="t3">
+          <p class="opt" aria-hidden="true" style="--sk:.54"><b>OTTI</b><i>4/10</i></p>
+          <div class="step__body sv sv--b">
+            <svg class="lc" style="--rot:90deg" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="40" pathLength="100"/></svg>
+            <h2 class="tt tt--sv" id="t3">Lenti progressive</h2>
+            <p class="tx">Siamo specialisti Varilux. Per chi passa ore davanti agli schermi, lenti Eyezen.</p>
+          </div>
+        </section>
+
+        <!-- 5/10 — lenti a contatto -->
+        <section class="step step--sv" id="contatto" data-tone="ink" aria-labelledby="t4">
+          <p class="opt" aria-hidden="true" style="--sk:.46"><b>CORSO</b><i>5/10</i></p>
+          <div class="step__body sv sv--c">
+            <svg class="lc" style="--rot:225deg" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="40" pathLength="100"/></svg>
+            <h2 class="tt tt--sv" id="t4">Lenti a contatto</h2>
+            <p class="tx">Ti aiutiamo a scegliere le più adatte e ti insegniamo ad applicarle e a toglierle, anche se è la prima volta.</p>
+          </div>
+        </section>
+
+        <!-- 6/10 — bambini -->
+        <section class="step step--sv" id="bambini" data-tone="carta" aria-labelledby="t5">
+          <p class="opt" aria-hidden="true" style="--sk:.4"><b>UMBERT</b><i>6/10</i></p>
+          <div class="step__body sv sv--b sv--mir">
+            <svg class="lc" style="--rot:315deg" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="40" pathLength="100"/></svg>
+            <h2 class="tt tt--sv" id="t5">Occhiali per i bambini</h2>
+            <p class="tx">Lenti Eyezen Kids per i 6–12 anni, e occhiali da sole con lenti di qualità che proteggono dai raggi UV.</p>
+          </div>
+        </section>
+
+        <!-- 7/10 — miopia -->
+        <section class="step step--sv" id="miopia" data-tone="azzurro" aria-labelledby="t6">
+          <p class="opt" aria-hidden="true" style="--sk:.35"><b>ORISTA</b><i>7/10</i></p>
+          <div class="step__body sv sv--a sv--mir">
+            <svg class="lc" style="--rot:45deg" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="40" pathLength="100"/></svg>
+            <h2 class="tt tt--sv" id="t6">Miopia nei ragazzi</h2>
+            <p class="tx">Lenti Stellest 2.0, pensate per accompagnare la crescita di bambini e ragazzi con miopia.</p>
+            <figure class="ph ph--round">
+              <img src="foto/ritratto-camice.webp" width="800" height="1422" loading="lazy"
+                   alt="Un membro del team in camice bianco, con gli occhiali, tiene in mano un opuscolo delle lenti Stellest 2.0.">
+            </figure>
+          </div>
+        </section>
+
+        <!-- 8/10 — controllo -->
+        <section class="step step--sv" id="controllo" data-tone="ink" aria-labelledby="t7">
+          <p class="opt" aria-hidden="true" style="--sk:.31"><b>NOBAL</b><i>8/10</i></p>
+          <div class="step__body sv sv--c sv--mir">
+            <svg class="lc" style="--rot:180deg" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="40" pathLength="100"/></svg>
+            <h2 class="tt tt--sv" id="t7">Un controllo</h2>
+            <p class="tx">Le tue lenti sono ancora adatte alla tua vista? Passa a farle controllare.</p>
+          </div>
+        </section>
+
+        <!-- 9/10 — le persone -->
+        <section class="step step--persone" id="persone" data-tone="azzurro" aria-labelledby="t8">
+          <p class="opt" aria-hidden="true" style="--sk:.28"><b>DINO</b><i>9/10</i></p>
+          <div class="step__body">
+            <blockquote class="q">
+              <p id="t8">“La tua vista, le tue esigenze, la nostra attenzione.”</p>
+              <footer>Così si presenta Ottica Baldino sui suoi canali.</footer>
+            </blockquote>
+            <p class="tx">Da Ottica Baldino non trovi soltanto occhiali: trovi persone pronte ad ascoltarti, a capire che cosa ti serve e ad accompagnarti verso l’occhiale più adatto a te.</p>
+            <div class="trio">
+              <figure class="ph ph--round">
+                <img src="foto/ritratto-sole.webp" width="800" height="1000" loading="lazy"
+                     alt="Ritratto di un membro del team in camice bianco con il monogramma del negozio e occhiali da sole.">
+              </figure>
+              <figure class="ph ph--round">
+                <img src="foto/rayban-targa.webp" width="900" height="1125" loading="lazy"
+                     alt="Un paio di occhiali da sole neri su un piano chiaro, accanto a una targhetta blu con la scritta Ottica Baldino Oristano.">
+              </figure>
+              <figure class="ph ph--round">
+                <img src="foto/trio-estate.webp" width="1000" height="1250" loading="lazy"
+                     alt="Tre persone del team in negozio, con occhiali da sole, un ombrellino e giochi da spiaggia: foto di una campagna estiva.">
+              </figure>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- 10/10 — orari e dove: la riga più piccola, tutto a fuoco -->
+  <section class="dove" id="orari" data-tone="ink" aria-labelledby="t-dove">
+    <p class="ten" aria-hidden="true">10/10</p>
+
+    <div class="dove__orari">
+      <h2 class="tt" id="t-dove">Orari e dove siamo</h2>
+      <p class="stato" id="stato" role="status"><span class="stato__dot" aria-hidden="true"></span><span id="stato-txt">Orari di apertura</span></p>
+
+      <table class="orari">
+        <caption class="sr-only">Orari di apertura</caption>
+        <thead class="sr-only"><tr><th scope="col">Giorno</th><th scope="col">Orario</th></tr></thead>
+        <tbody>
+          <tr data-g="1"><th scope="row">Lunedì</th><td><span>9:00–13:00</span> <span>16:30–19:45</span></td></tr>
+          <tr data-g="2"><th scope="row">Martedì</th><td><span>9:00–13:00</span> <span>16:30–19:45</span></td></tr>
+          <tr data-g="3"><th scope="row">Mercoledì</th><td><span>9:00–13:00</span> <span>16:30–19:45</span></td></tr>
+          <tr data-g="4"><th scope="row">Giovedì</th><td><span>9:00–13:00</span> <span>16:30–19:45</span></td></tr>
+          <tr data-g="5"><th scope="row">Venerdì</th><td><span>9:00–13:00</span> <span>16:30–19:45</span></td></tr>
+          <tr data-g="6"><th scope="row">Sabato</th><td><span>9:00–13:00</span></td></tr>
+          <tr data-g="0"><th scope="row">Domenica</th><td>Chiuso</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="dove__mappa">
+      <figure class="mappa">
+        <div class="mappa__cerchio">
+          <iframe title="Mappa: Ottica Baldino, Corso Umberto I 56, Oristano" loading="lazy" referrerpolicy="no-referrer" tabindex="-1"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=8.5890%2C39.9032%2C8.5940%2C39.9070&amp;layer=mapnik&amp;marker=39.9050896%2C8.591497"></iframe>
+          <a class="mappa__link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ottica+Baldino%2C+Corso+Umberto+I+56%2C+09170+Oristano" rel="noopener"><span class="sr-only">Apri le indicazioni stradali su Google Maps</span></a>
+        </div>
+        <figcaption><a href="https://www.openstreetmap.org/?mlat=39.9050896&amp;mlon=8.591497#map=18/39.9050896/8.591497" rel="noopener">Apri la mappa più grande</a></figcaption>
+      </figure>
+
+      <address class="indirizzo">
+        <span class="indirizzo__via">Corso Umberto I, 56</span>
+        <span>09170 Oristano (OR)</span>
+      </address>
+
+      <div class="cta">
+        <a class="btn btn--big btn--azz" href="tel:+39078378375">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Chiama
+        </a>
+        <a class="btn btn--big btn--line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ottica+Baldino%2C+Corso+Umberto+I+56%2C+09170+Oristano" rel="noopener">Indicazioni stradali</a>
+      </div>
+
+      <ul class="contatti">
+        <li><a class="contatti__tel" href="tel:+39078378375">0783 78375</a></li>
+        <li><a href="mailto:ottica.baldino@tiscali.it">ottica.baldino@tiscali.it</a></li>
+        <li>
+          <a href="https://www.facebook.com/OtticaBaldino/" rel="noopener">Facebook</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://www.instagram.com/otticabaldino/" rel="noopener">Instagram</a>
+        </li>
+      </ul>
+    </div>
+
+    <footer class="foot">
+      <span class="logo logo--foot" role="img" aria-label="Ottica Baldino 1884"></span>
+      <p class="foot__bozza"><strong>Bozza non ufficiale preparata da Mockly.</strong> Questa pagina non è il sito ufficiale di Ottica Baldino: testi, orari e fotografie vanno confermati dai titolari prima di qualunque uso.</p>
+      <p class="foot__mockly">Una proposta di <a href="https://mockly.it" rel="noopener">Mockly</a>, studio web di Oristano.</p>
+    </footer>
+  </section>
+
+  <a class="callbar" href="tel:+39078378375" aria-label="Chiama Ottica Baldino al 0783 78375">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    Chiama · 0783 78375
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
